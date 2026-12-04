@@ -20,4 +20,7 @@ class SumTest(
             it.toString().toIntOrNull() ?: 0
         }
     }
-}
+}@SimpleFunction(description = "Adds two numbers.")
+    fun Add(a: Int, b: Int): Int {
+        return a + b
+    }
